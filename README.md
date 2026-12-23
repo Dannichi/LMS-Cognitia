@@ -1,43 +1,54 @@
 # Cognitia LMS — Learning Management System
 
 ## Project Description
-[Insert the project description we prepared.]
 
-## Screenshots
+Cognitia is a university-oriented Learning Management System (LMS) 
+prototype designed to provide a centralized digital platform for 
+managing and accessing academic activities and information.
 
-### Landing Page
-![Cognitia Landing Page](screenshots/landing-page.png)
+The project is currently under active development, focusing primarily 
+on front-end development using **HTML5, CSS3, and Vanilla JavaScript**. 
+It serves both as a developing web system and as a practical learning 
+project for improving front-end programming, JavaScript proficiency, 
+web design, and software development skills.
 
-### Administrator Dashboard
-![Administrator Dashboard](screenshots/admin-dashboard.png)
+Cognitia is designed around three primary user roles:
 
-### Professor Dashboard
-![Professor Dashboard](screenshots/professor-dashboard.png)
+- **Administrator** – Responsible for managing the academic structure, 
+  users, programs, sections, courses, announcements, and other 
+  administrative activities.
 
-### Student Dashboard
-![Student Dashboard](screenshots/student-dashboard.png)
+- **Professor** – Provided with an interface for managing courses, 
+  lessons, assignments, quizzes, grades, announcements, and academic 
+  schedules.
 
-## Technology Stack
+- **Student** – Provided with an interface for accessing courses, 
+  viewing lessons, completing assignments and quizzes, checking grades, 
+  and monitoring academic activities.
 
-### Frontend
-- HTML5
-- CSS3
-- Vanilla JavaScript
+The current front-end prototype includes a public landing page, login 
+and registration interfaces, and separate dashboards for administrators, 
+professors, and students. It also incorporates interactive components 
+such as navigation sidebars, forms, modals, calendars, tables, dashboard 
+statistics, and other interface elements.
 
-### Libraries and Resources
-- Font Awesome — Icons
-- Google Fonts — Typography
+At its current stage, Cognitia does not yet have a backend server or 
+a connected database. Its prototype data handling relies on JavaScript 
+and browser `localStorage` to simulate account management, sessions, 
+and academic records. These implementations are intended for front-end 
+development and testing rather than actual institutional use.
 
-### Current Data Storage
-- Browser localStorage — Prototype data persistence
+The long-term objective is to develop Cognitia into a functional 
+full-stack Learning Management System by gradually introducing backend 
+technologies, API integration, database management, secure authentication, 
+and server-side authorization.
 
-## Development Status
+Beyond building the system itself, Cognitia is also a continuous 
+learning project. Development will progress incrementally as its 
+developer strengthens their understanding of JavaScript, front-end 
+engineering, UI/UX design, backend development, and database concepts.
 
-Cognitia is currently under active development.
-The frontend is being improved while backend and database
-technologies are being studied and prepared for future integration.
-
-**Current Stage:** Frontend Development
-**Backend:** Not yet implemented
-**Database:** Not yet implemented
-**Deployment:** Not yet available
+**The guiding principle of Cognitia is to build a functional, maintainable, 
+and user-friendly academic platform while developing the programming 
+knowledge and problem-solving skills necessary to understand, improve, 
+and independently maintain the system.**
